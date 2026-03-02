@@ -1,0 +1,88 @@
+body{
+  margin:0;
+  background:#2f2f5a;
+  font-family:Orbitron, sans-serif;
+  color:white;
+}
+
+.container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.card{
+  width:360px;
+  padding:30px;
+  border-radius:15px;
+  text-align:center;
+  background:#0a0a1a;
+  border:2px solid #00f7ff;
+  box-shadow:0 0 20px #00f7ff;
+}
+
+.title{
+  color:#00f7ff;
+  text-shadow:0 0 10px #00f7ff;
+}
+
+.button{
+  width:100%;
+  margin:12px 0;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:black;
+  color:#00f7ff;
+  font-size:16px;
+  border:2px solid #00f7ff;
+  cursor:pointer;
+  transition:0.3s;
+  box-shadow:0 0 10px #00f7ff;
+}
+
+.button:hover{
+  background:#00f7ff;
+  color:black;
+  transform:scale(1.05);
+}
+
+.info{
+  margin:8px 0;
+  color:#ff00ff;
+  text-shadow:0 0 8px #ff00ff;
+}
+
+.progressBar{
+  height:12px;
+  background:#111;
+  border-radius:10px;
+  overflow:hidden;
+  margin:15px 0;
+  border:1px solid #00f7ff;
+}
+
+.progressFill{
+  height:100%;
+  background:linear-gradient(90deg,#00f7ff,#ff00ff);
+  box-shadow:0 0 10px #00f7ff;
+  transition:0.4s;
+}
+
+.smallBtn{
+  margin-top:10px;
+  padding:8px 15px;
+  border:none;
+  border-radius:8px;
+  background:black;
+  color:#ff0055;
+  border:2px solid #ff0055;
+  cursor:pointer;
+  box-shadow:0 0 10px #ff0055;
+}
+
+.smallBtn:hover{
+  background:#ff0055;
+  color:white;
+}
